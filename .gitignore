@@ -1,0 +1,69 @@
+# --- Node / npm / yarn / pnpm ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# package manager caches (обычно не коммитят)
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# --- Build artifacts ---
+dist/
+dist-electron/
+out/
+build/
+release/
+releases/
+*.map
+
+# --- Electron / installers ---
+*.dmg
+*.exe
+*.msi
+*.AppImage
+*.deb
+*.rpm
+*.snap
+*.nupkg
+*.blockmap
+latest*.yml
+
+# --- Vite / Webpack / bundlers ---
+.vite/
+.cache/
+.parcel-cache/
+.eslintcache
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Env / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Coverage / tests ---
+coverage/
+.nyc_output/
+
+# --- Electron runtime data (иногда появляются локально) ---
+*.pid
+*.seed
